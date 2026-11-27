@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Form</title>
+</head>
+<body>
+
+    <h2>User Form</h2>
+
+    <!-- <form method="GET">
+        <label>Value1:</label>
+        <input type="text" name="num1"><br><br>
+
+        <label>Value2:</label>
+        <input type="text" name="num2"><br><br>
+
+        <button type="submit">Submit</button>
+
+        <label>Output:</label>
+        <input type="text" value="{{ output }}"><br><br>
+    </form> -->
+
+    <!-- <form method="POST">
+        {% csrf_token %}
+        <label>Value1:</label>
+        <input type="text" name="num1" value="{{ n1 }}"><br><br>
+
+        <label>Value2:</label>
+        <input type="text" name="num2" value="{{ n2 }}"><br><br>
+
+        <button type="submit">Submit</button>
+
+        <label>Output:</label>
+        <input type="text" value="{{ output }}"><br><br>
+    </form>
+
+</body>
+</html> -->
+
+
+ <form method="POST">
+       {% csrf_token %}
+
+       <!-- ab hm yahn jo hm ny form bnaya hy wo yahn call kryn gy. -->
+       <!-- jo key bnai thi wohi likhni hy. -->
+        {{form}}                         
+
+        <button type="submit">Submit</button>
+
+        <label>Output:</label>
+        <input type="text" value="{{ output }}"><br><br>
+    </form>
+
+</body>
+</html>

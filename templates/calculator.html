@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+    <h2>[Calculate Now]</h2>
+
+ <form method="POST">
+       {% csrf_token %}
+
+       <label>Value1:</label>
+       <!-- ya jo class="form-control" hy woh bootstrap ki class hy jisse input box ka style form k hisab sy acha rehta hy. -->
+        <!-- ya form control class hm kahi bhi UI acha bnany k liye use kr skty hy. -->
+        <input type="text" name="num1" class="form-control" value="{{n1}}"><br><br>   
+       <label>Operator:</label>
+        <br>
+       <select name="opr" class="form-control">
+            <option value="+">Add</option>
+            <option value="-">Subtract</option>
+            <option value="*">Multiply</option>
+            <option value="/">Divide</option>
+       </select><br><br>
+
+        <label>Value2:</label>
+        <input type="text" name="num2" class="form-control" value="{{n2}}"><br><br>
+
+
+        <button type="submit">Calculate</button>
+
+        <label>Output:</label>
+        <input type="text" class="form-control" value="{{finalans}}">><br><br>
+    </form>
+
+</body>
+</html>

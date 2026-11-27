@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models Data</title>
+</head>
+<body>
+
+    <h1>Models Data</h1>
+
+    {% for item in serviceData %}
+
+        <h2>{{ item.service_title }}</h2>
+        <p>{{ item.service_icon }}</p>
+        <p>{{ item.service_des }}</p>
+
+    {% endfor %}
+
+</body>
+</html>

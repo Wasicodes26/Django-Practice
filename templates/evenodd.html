@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even Odd Checker</title>
+</head>
+<body>
+
+    <h2>[Even | Odd Checker]</h2>
+
+ <form method="POST">
+    {% if error %}
+    <div class="alert alert-danger" role="alert">
+    Please Enter The Value
+    </div>      
+    {% endif %}
+     {% csrf_token %}
+
+       <label>Enter Value:</label>
+        <input type="text" name="num1" class="form-control" ><br><br>   
+       
+        <button type="submit">Even | Odd</button>
+
+        <label>Output:</label>
+        <input type="text" class="form-control" value="{{c}}">><br><br>
+    </form>
+
+</body>
+</html>
